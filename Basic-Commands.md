@@ -6,7 +6,7 @@ curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
 sudo apt install -y nodejs
 ```
 
-Install dependencies with npm 
+## Install dependencies with npm 
 ```
 cd frontend
 npm install
