@@ -1,5 +1,5 @@
 ### Multiplication
-- Use ***** for explicit product
+- Use * for explicit product
 - Example : `2*x`
 
 ### Division
@@ -7,7 +7,7 @@
 - Example : `2/x` , `1/(x+1)`
 
 ### Powers
-- Use ****** 
+- Use **
 - Example : `x**2` , `(x+1)**3`
 
 ### Roots
